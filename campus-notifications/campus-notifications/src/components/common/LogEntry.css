@@ -1,0 +1,22 @@
+.log-entry {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  padding: 7px 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+  border-bottom: 1px solid var(--border);
+  transition: background 0.1s;
+  flex-wrap: wrap;
+}
+
+.log-entry:hover { background: var(--surface2); }
+
+.log-entry--error  { border-left: 2px solid var(--log-error); }
+.log-entry--warn   { border-left: 2px solid var(--log-warn); }
+.log-entry--success { border-left: 2px solid var(--log-success); }
+
+.log-entry__time { color: var(--text-dim); font-size: 11px; flex-shrink: 0; }
+.log-entry__stack { color: var(--accent-hover); font-size: 12px; flex-shrink: 0; }
+.log-entry__pkg   { color: var(--text-dim); font-size: 11px; flex-shrink: 0; }
+.log-entry__msg   { color: var(--text); word-break: break-word; }

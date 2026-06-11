@@ -1,0 +1,42 @@
+.logs-summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.logs-level-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 5px 10px;
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+.logs-level-btn:hover, .logs-level-btn.active {
+  border-color: var(--border-light);
+  background: var(--surface2);
+}
+
+.logs-level-count {
+  font-size: 11px;
+  color: var(--text-dim);
+  font-family: var(--mono);
+}
+
+.logs-clear-filter { padding: 5px 10px; }
+
+.logs-search {
+  margin-bottom: 16px;
+}
+
+.logs-viewer {
+  padding: 0;
+  overflow: hidden;
+  max-height: 70vh;
+  overflow-y: auto;
+}
